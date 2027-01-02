@@ -4,6 +4,8 @@
 
 # alert-deprecated-20261006
 
+> 📊 **Docs & visual dashboard:** [docs/README.md](docs/README.md) — deprecation status, directory structure, test commands and the P1 pilot results generated from this repository's own files.
+
 ALERT (deprecated 2026-10-06) — ACL 익명 투고 원고 소스: Supersession-Aware Retrieval for Product–Litigation Risk Entailment
 
 > **상태: Deprecated (2026-10-06).** 보관용 저장소입니다. 새 작업은 이 저장소에서 진행하지 않습니다.
